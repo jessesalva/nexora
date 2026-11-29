@@ -40,7 +40,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 49,
+    "dias_ate_viagem": 48,
     "potencial_comercial": 84,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -94,7 +94,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 42,
+    "dias_ate_viagem": 41,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -148,7 +148,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 17,
+    "dias_ate_viagem": 16,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -202,7 +202,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 83,
+    "dias_ate_viagem": 82,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -255,7 +255,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 39,
+    "dias_ate_viagem": 38,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -309,7 +309,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 32,
+    "dias_ate_viagem": 31,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -363,7 +363,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -417,7 +417,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 79,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -428,60 +428,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 83.5,
-    "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Milano - Siviglia - Futurotel Sevilla",
-    "produto": "Futurotel Sevilla",
-    "origem": "Milano",
-    "destino": "Siviglia",
-    "preco": 81.81,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2026-12-14",
-    "volta": "2026-12-17",
-    "imagem": "https://hotels.staticroot.com/hotels/xulwywomm0ulcdy8ax3b.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=46673207043&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 3,
-    "preco_por_dia": 27.27,
-    "mediana_preco_produto": 214.81,
-    "anomalia_preco_percentual": 61.91,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 4,
-    "desconto_percentual": 0,
-    "nexora_score": 82.79,
-    "score_detalhes": {
-      "preco_global": 19.89,
-      "preco_por_dia": 19.9,
-      "destino": 15.0,
-      "rota": 5,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 7
-    },
-    "mediana_preco_feed": 509.18,
-    "duracao_validada": 3,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 16,
-    "potencial_comercial": 83,
-    "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "excelente_preco_dia",
-      "duracao_atrativa",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 82.43,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -525,7 +471,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 54,
+    "dias_ate_viagem": 53,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -579,7 +525,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 20,
+    "dias_ate_viagem": 19,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -590,6 +536,60 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 81.02,
+    "categoria_score": "MUITO BOA"
+  },
+  {
+    "nome": "Milano - Siviglia - Futurotel Sevilla",
+    "produto": "Futurotel Sevilla",
+    "origem": "Milano",
+    "destino": "Siviglia",
+    "preco": 81.81,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2026-12-14",
+    "volta": "2026-12-17",
+    "imagem": "https://hotels.staticroot.com/hotels/xulwywomm0ulcdy8ax3b.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=46673207043&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 3,
+    "preco_por_dia": 27.27,
+    "mediana_preco_produto": 214.81,
+    "anomalia_preco_percentual": 61.91,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 4,
+    "desconto_percentual": 0,
+    "nexora_score": 79.79,
+    "score_detalhes": {
+      "preco_global": 19.89,
+      "preco_por_dia": 19.9,
+      "destino": 15.0,
+      "rota": 5,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 5,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 509.18,
+    "duracao_validada": 3,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 15,
+    "potencial_comercial": 83,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "excelente_preco_dia",
+      "duracao_atrativa",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 80.78,
     "categoria_score": "MUITO BOA"
   },
   {
@@ -633,7 +633,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 19,
+    "dias_ate_viagem": 18,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -687,7 +687,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 41,
+    "dias_ate_viagem": 40,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -740,7 +740,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 48,
+    "dias_ate_viagem": 47,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -794,7 +794,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 55,
+    "dias_ate_viagem": 54,
     "potencial_comercial": 71,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -847,7 +847,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 55,
+    "dias_ate_viagem": 54,
     "potencial_comercial": 71,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -900,7 +900,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 43,
+    "dias_ate_viagem": 42,
     "potencial_comercial": 70,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -910,6 +910,59 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 80.12,
+    "categoria_score": "MUITO BOA"
+  },
+  {
+    "nome": "Cagliari - Firenze - hu Firenze Camping in Town",
+    "produto": "hu Firenze Camping in Town",
+    "origem": "Cagliari",
+    "destino": "Firenze",
+    "preco": 88.86,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-02-12",
+    "volta": "2027-02-14",
+    "imagem": "https://hotels.staticroot.com/gh/212061365_qlrbtl.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=46978717740&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 2,
+    "preco_por_dia": 44.43,
+    "mediana_preco_produto": 155.39,
+    "anomalia_preco_percentual": 42.81,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 3,
+    "desconto_percentual": 0,
+    "nexora_score": 84.98,
+    "score_detalhes": {
+      "preco_global": 19.83,
+      "preco_por_dia": 19.15,
+      "destino": 15.0,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 7,
+      "duracao": 6
+    },
+    "mediana_preco_feed": 509.18,
+    "duracao_validada": 2,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 75,
+    "potencial_comercial": 71,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "bom_preco_dia",
+      "boa_antecedencia"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 80.04,
     "categoria_score": "MUITO BOA"
   },
   {
@@ -953,7 +1006,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 56,
+    "dias_ate_viagem": 55,
     "potencial_comercial": 71,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -1006,7 +1059,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 41,
+    "dias_ate_viagem": 40,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -1017,60 +1070,6 @@
     "nota_anomalia": 68.53,
     "nota_anomalia_ajustada": 54.82,
     "ranking_final": 79.92,
-    "categoria_score": "MUITO BOA"
-  },
-  {
-    "nome": "Roma - Costa Blanca - Soul Beach Hotel By Mc - Adults Recommended",
-    "produto": "Adults Recommended",
-    "origem": "Roma",
-    "destino": "Costa Blanca",
-    "preco": 163.86,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2026-12-15",
-    "volta": "2026-12-19",
-    "imagem": "https://hotels.staticroot.com/hotels/hi29zsnchscglzmt5xs7.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=46599297105&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 4,
-    "preco_por_dia": 40.97,
-    "mediana_preco_produto": 462.52,
-    "anomalia_preco_percentual": 64.57,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 11,
-    "desconto_percentual": 0,
-    "nexora_score": 83.41,
-    "score_detalhes": {
-      "preco_global": 18.42,
-      "preco_por_dia": 19.41,
-      "destino": 14.1,
-      "rota": 8.48,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 7
-    },
-    "mediana_preco_feed": 509.18,
-    "duracao_validada": 4,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 17,
-    "potencial_comercial": 73,
-    "sinais_comerciais": [
-      "preco_atrativo",
-      "bom_preco_dia",
-      "duracao_ideal",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 79.78,
     "categoria_score": "MUITO BOA"
   }
 ]
