@@ -40,7 +40,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 29,
+    "dias_ate_viagem": 28,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -51,6 +51,60 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 85.12,
+    "categoria_score": "EXCELENTE"
+  },
+  {
+    "nome": "Venezia - Sicilia Occidentale - Residence Garibaldi",
+    "produto": "Residence Garibaldi",
+    "origem": "Venezia",
+    "destino": "Sicilia Occidentale",
+    "preco": 113.92,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-01-15",
+    "volta": "2027-01-19",
+    "imagem": "https://hotels.staticroot.com/hotels/pg5mjghsdvwdvqyoropk.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47000404151&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 4,
+    "preco_por_dia": 28.48,
+    "mediana_preco_produto": 217.65,
+    "anomalia_preco_percentual": 47.66,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 5,
+    "desconto_percentual": 0,
+    "nexora_score": 86.26,
+    "score_detalhes": {
+      "preco_global": 19.47,
+      "preco_por_dia": 19.87,
+      "destino": 13.92,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 502.56,
+    "duracao_validada": 4,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 82,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "excelente_preco_dia",
+      "duracao_ideal",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 84.04,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -94,7 +148,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 13,
+    "dias_ate_viagem": 12,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -148,7 +202,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 49,
+    "dias_ate_viagem": 48,
     "potencial_comercial": 80,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -202,7 +256,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 71,
+    "dias_ate_viagem": 70,
     "potencial_comercial": 86,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -213,60 +267,6 @@
     "nota_anomalia": 80.58,
     "nota_anomalia_ajustada": 64.46,
     "ranking_final": 83.05,
-    "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Milano - Sicilia Occidentale - Residence Garibaldi",
-    "produto": "Residence Garibaldi",
-    "origem": "Milano",
-    "destino": "Sicilia Occidentale",
-    "preco": 101.0,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2026-12-14",
-    "volta": "2026-12-18",
-    "imagem": "https://hotels.staticroot.com/hotels/pg5mjghsdvwdvqyoropk.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=46337253704&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 4,
-    "preco_por_dia": 25.25,
-    "mediana_preco_produto": 217.65,
-    "anomalia_preco_percentual": 53.6,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 5,
-    "desconto_percentual": 0,
-    "nexora_score": 83.93,
-    "score_detalhes": {
-      "preco_global": 19.65,
-      "preco_por_dia": 19.93,
-      "destino": 14.34,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 5,
-      "duracao": 7
-    },
-    "mediana_preco_feed": 502.56,
-    "duracao_validada": 4,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 14,
-    "potencial_comercial": 82,
-    "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "excelente_preco_dia",
-      "duracao_ideal",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 82.76,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -310,7 +310,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 42,
+    "dias_ate_viagem": 41,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -364,7 +364,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 63,
+    "dias_ate_viagem": 62,
     "potencial_comercial": 85,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -418,7 +418,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 42,
+    "dias_ate_viagem": 41,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -472,7 +472,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 11,
+    "dias_ate_viagem": 10,
     "potencial_comercial": 79,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -526,7 +526,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 50,
+    "dias_ate_viagem": 49,
     "potencial_comercial": 78,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -580,7 +580,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 54,
+    "dias_ate_viagem": 53,
     "potencial_comercial": 84,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -634,7 +634,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 39,
+    "dias_ate_viagem": 38,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -688,7 +688,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 59,
+    "dias_ate_viagem": 58,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -741,7 +741,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 41,
+    "dias_ate_viagem": 40,
     "potencial_comercial": 86,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -795,7 +795,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 43,
+    "dias_ate_viagem": 42,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -848,7 +848,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 109,
+    "dias_ate_viagem": 108,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -901,7 +901,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 18,
+    "dias_ate_viagem": 17,
     "potencial_comercial": 79,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -954,7 +954,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 42,
+    "dias_ate_viagem": 41,
     "potencial_comercial": 75,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -965,6 +965,59 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 81.29,
+    "categoria_score": "MUITO BOA"
+  },
+  {
+    "nome": "Palermo - Milano - B&B Hotel Milano-Monza",
+    "produto": "Monza",
+    "origem": "Palermo",
+    "destino": "Milano",
+    "preco": 86.44,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-01-15",
+    "volta": "2027-01-17",
+    "imagem": "https://hotels.staticroot.com/hotels/oqviw5efanuljpis9ic1.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=46855725856&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 2,
+    "preco_por_dia": 43.22,
+    "mediana_preco_produto": 167.57,
+    "anomalia_preco_percentual": 48.42,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 3,
+    "desconto_percentual": 0,
+    "nexora_score": 85.54,
+    "score_detalhes": {
+      "preco_global": 19.85,
+      "preco_por_dia": 19.29,
+      "destino": 14.4,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 6
+    },
+    "mediana_preco_feed": 502.56,
+    "duracao_validada": 2,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 74,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "bom_preco_dia",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 81.25,
     "categoria_score": "MUITO BOA"
   },
   {
@@ -1008,7 +1061,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 74,
+    "dias_ate_viagem": 73,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -1019,60 +1072,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 81.16,
-    "categoria_score": "MUITO BOA"
-  },
-  {
-    "nome": "Venezia - Costa Dorada - Apolo Suites Rentalmar",
-    "produto": "Apolo Suites Rentalmar",
-    "origem": "Venezia",
-    "destino": "Costa Dorada",
-    "preco": 120.3,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-01-31",
-    "volta": "2027-02-03",
-    "imagem": "https://hotels.staticroot.com/hotels/p0j6uciprqyfzyazih1l.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47000404218&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 3,
-    "preco_por_dia": 40.1,
-    "mediana_preco_produto": 303.56,
-    "anomalia_preco_percentual": 60.37,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 3,
-    "desconto_percentual": 0,
-    "nexora_score": 85.38,
-    "score_detalhes": {
-      "preco_global": 19.34,
-      "preco_por_dia": 19.49,
-      "destino": 14.55,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 7,
-      "duracao": 7
-    },
-    "mediana_preco_feed": 502.56,
-    "duracao_validada": 3,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 62,
-    "potencial_comercial": 73,
-    "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "bom_preco_dia",
-      "duracao_atrativa",
-      "boa_antecedencia"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 80.86,
     "categoria_score": "MUITO BOA"
   }
 ]
