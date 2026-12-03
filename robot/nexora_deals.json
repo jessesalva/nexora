@@ -40,7 +40,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 47,
+    "dias_ate_viagem": 46,
     "potencial_comercial": 84,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -94,7 +94,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 55,
+    "dias_ate_viagem": 54,
     "potencial_comercial": 84,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -148,7 +148,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 37,
+    "dias_ate_viagem": 36,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -202,7 +202,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -256,7 +256,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 40,
+    "dias_ate_viagem": 39,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -267,59 +267,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 84.32,
-    "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Napoli - Venezia - Hotel Altieri",
-    "produto": "Hotel Altieri",
-    "origem": "Napoli",
-    "destino": "Venezia",
-    "preco": 57.7,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2026-12-18",
-    "volta": "2026-12-20",
-    "imagem": "https://hotels.staticroot.com/hotels/kqtes5q8lqo72prkjfjh.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47018204743&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 2,
-    "preco_por_dia": 28.85,
-    "mediana_preco_produto": 148.43,
-    "anomalia_preco_percentual": 61.13,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 8,
-    "desconto_percentual": 0,
-    "nexora_score": 86.88,
-    "score_detalhes": {
-      "preco_global": 19.99,
-      "preco_por_dia": 19.89,
-      "destino": 15.0,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 6
-    },
-    "mediana_preco_feed": 505.06,
-    "duracao_validada": 2,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 16,
-    "potencial_comercial": 81,
-    "sinais_comerciais": [
-      "preco_excepcional",
-      "excelente_preco_dia",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 84.08,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -363,7 +310,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 37,
+    "dias_ate_viagem": 36,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -417,7 +364,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 47,
+    "dias_ate_viagem": 46,
     "potencial_comercial": 80,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -471,7 +418,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 61,
+    "dias_ate_viagem": 60,
     "potencial_comercial": 85,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -482,59 +429,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 83.57,
-    "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Pescara - Tirana - Vh Eurostar Tirana Hotel Congress & Spa",
-    "produto": "Vh Eurostar Tirana Hotel Congress & Spa",
-    "origem": "Pescara",
-    "destino": "Tirana",
-    "preco": 56.71,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2026-12-18",
-    "volta": "2026-12-20",
-    "imagem": "https://hotels.staticroot.com/hotels/rchuxkxcve7i5f6z9vzy.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47018204742&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 2,
-    "preco_por_dia": 28.36,
-    "mediana_preco_produto": 92.84,
-    "anomalia_preco_percentual": 38.92,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 9,
-    "desconto_percentual": 0,
-    "nexora_score": 86.43,
-    "score_detalhes": {
-      "preco_global": 20.0,
-      "preco_por_dia": 19.89,
-      "destino": 14.55,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 6
-    },
-    "mediana_preco_feed": 505.06,
-    "duracao_validada": 2,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 16,
-    "potencial_comercial": 81,
-    "sinais_comerciais": [
-      "preco_excepcional",
-      "excelente_preco_dia",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 97.3,
-    "nota_anomalia_ajustada": 77.84,
-    "ranking_final": 83.51,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -578,7 +472,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 79,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -588,6 +482,59 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 83.4,
+    "categoria_score": "EXCELENTE"
+  },
+  {
+    "nome": "Bari - Tirana - Vh Eurostar Tirana Hotel Congress & Spa",
+    "produto": "Vh Eurostar Tirana Hotel Congress & Spa",
+    "origem": "Bari",
+    "destino": "Tirana",
+    "preco": 50.56,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-02-05",
+    "volta": "2027-02-07",
+    "imagem": "https://hotels.staticroot.com/hotels/rchuxkxcve7i5f6z9vzy.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47010651051&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 2,
+    "preco_por_dia": 25.28,
+    "mediana_preco_produto": 92.84,
+    "anomalia_preco_percentual": 45.54,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 9,
+    "desconto_percentual": 0,
+    "nexora_score": 85.93,
+    "score_detalhes": {
+      "preco_global": 20.0,
+      "preco_por_dia": 19.93,
+      "destino": 15.0,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 7,
+      "duracao": 6
+    },
+    "mediana_preco_feed": 505.06,
+    "duracao_validada": 2,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 64,
+    "potencial_comercial": 78,
+    "sinais_comerciais": [
+      "preco_excepcional",
+      "excelente_preco_dia",
+      "boa_antecedencia"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 82.66,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -631,7 +578,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 40,
+    "dias_ate_viagem": 39,
     "potencial_comercial": 78,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -642,6 +589,59 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 82.47,
+    "categoria_score": "EXCELENTE"
+  },
+  {
+    "nome": "Napoli - Venezia - Hotel Altieri",
+    "produto": "Hotel Altieri",
+    "origem": "Napoli",
+    "destino": "Venezia",
+    "preco": 57.7,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2026-12-18",
+    "volta": "2026-12-20",
+    "imagem": "https://hotels.staticroot.com/hotels/kqtes5q8lqo72prkjfjh.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47018204743&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 2,
+    "preco_por_dia": 28.85,
+    "mediana_preco_produto": 148.43,
+    "anomalia_preco_percentual": 61.13,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 8,
+    "desconto_percentual": 0,
+    "nexora_score": 83.88,
+    "score_detalhes": {
+      "preco_global": 19.99,
+      "preco_por_dia": 19.89,
+      "destino": 15.0,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 5,
+      "duracao": 6
+    },
+    "mediana_preco_feed": 505.06,
+    "duracao_validada": 2,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 15,
+    "potencial_comercial": 81,
+    "sinais_comerciais": [
+      "preco_excepcional",
+      "excelente_preco_dia",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 82.43,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -685,7 +685,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -739,7 +739,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 41,
+    "dias_ate_viagem": 40,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -793,7 +793,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -805,59 +805,6 @@
     "nota_anomalia_ajustada": 75.8,
     "ranking_final": 82.0,
     "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Pescara - Tirana - Hotel Pandora Residence",
-    "produto": "Hotel Pandora Residence",
-    "origem": "Pescara",
-    "destino": "Tirana",
-    "preco": 64.24,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2026-12-18",
-    "volta": "2026-12-20",
-    "imagem": "https://hotels.staticroot.com/hotels/p1k66h7pbdnacwsnzh74.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47018204764&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 2,
-    "preco_por_dia": 32.12,
-    "mediana_preco_produto": 106.21,
-    "anomalia_preco_percentual": 39.52,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 6,
-    "desconto_percentual": 0,
-    "nexora_score": 84.18,
-    "score_detalhes": {
-      "preco_global": 19.96,
-      "preco_por_dia": 19.83,
-      "destino": 13.64,
-      "rota": 8.75,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 6
-    },
-    "mediana_preco_feed": 505.06,
-    "duracao_validada": 2,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 16,
-    "potencial_comercial": 79,
-    "sinais_comerciais": [
-      "preco_excepcional",
-      "bom_preco_dia",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 98.8,
-    "nota_anomalia_ajustada": 79.04,
-    "ranking_final": 81.86,
-    "categoria_score": "MUITO BOA"
   },
   {
     "nome": "Trapani - Montecatini Terme - Villa Maria",
@@ -900,7 +847,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -910,59 +857,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 81.75,
-    "categoria_score": "MUITO BOA"
-  },
-  {
-    "nome": "Napoli - Padova - Tulip Inn Padova",
-    "produto": "Tulip Inn Padova",
-    "origem": "Napoli",
-    "destino": "Padova",
-    "preco": 82.4,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2026-12-18",
-    "volta": "2026-12-20",
-    "imagem": "https://hotels.staticroot.com/gh/image-1791468843580_m3ivliMj1_.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47018204817&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 2,
-    "preco_por_dia": 41.2,
-    "mediana_preco_produto": 198.68,
-    "anomalia_preco_percentual": 58.53,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 4,
-    "desconto_percentual": 0,
-    "nexora_score": 86.36,
-    "score_detalhes": {
-      "preco_global": 19.86,
-      "preco_por_dia": 19.5,
-      "destino": 15.0,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 6
-    },
-    "mediana_preco_feed": 505.06,
-    "duracao_validada": 2,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 16,
-    "potencial_comercial": 74,
-    "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "bom_preco_dia",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 81.7,
     "categoria_score": "MUITO BOA"
   },
   {
@@ -1006,7 +900,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 41,
+    "dias_ate_viagem": 40,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -1060,7 +954,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 17,
+    "dias_ate_viagem": 16,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -1071,6 +965,113 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 81.09,
+    "categoria_score": "MUITO BOA"
+  },
+  {
+    "nome": "Torino - Tirana - Hotel La Cita",
+    "produto": "Hotel La Cita",
+    "origem": "Torino",
+    "destino": "Tirana",
+    "preco": 71.75,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-01-21",
+    "volta": "2027-01-24",
+    "imagem": "https://hotels.staticroot.com/hotels/cztc370njoj37zzwfmou.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47018204784&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 3,
+    "preco_por_dia": 23.92,
+    "mediana_preco_produto": 252.57,
+    "anomalia_preco_percentual": 71.59,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 6,
+    "desconto_percentual": 0,
+    "nexora_score": 79.6,
+    "score_detalhes": {
+      "preco_global": 19.93,
+      "preco_por_dia": 19.95,
+      "destino": 12.73,
+      "rota": 5.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 7,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 505.06,
+    "duracao_validada": 3,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 49,
+    "potencial_comercial": 84,
+    "sinais_comerciais": [
+      "preco_excepcional",
+      "excelente_preco_dia",
+      "duracao_atrativa",
+      "boa_antecedencia"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 80.98,
+    "categoria_score": "MUITO BOA"
+  },
+  {
+    "nome": "Torino - Costa di Valencia - Hotel Beleret",
+    "produto": "Hotel Beleret",
+    "origem": "Torino",
+    "destino": "Costa di Valencia",
+    "preco": 87.15,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-01-14",
+    "volta": "2027-01-16",
+    "imagem": "https://hotels.staticroot.com/hotels/82051_117_0.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47018204856&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 2,
+    "preco_por_dia": 43.58,
+    "mediana_preco_produto": 141.61,
+    "anomalia_preco_percentual": 38.46,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 3,
+    "desconto_percentual": 0,
+    "nexora_score": 85.13,
+    "score_detalhes": {
+      "preco_global": 19.81,
+      "preco_por_dia": 19.36,
+      "destino": 14.87,
+      "rota": 9.09,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 6
+    },
+    "mediana_preco_feed": 505.06,
+    "duracao_validada": 2,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 42,
+    "potencial_comercial": 74,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "bom_preco_dia",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 96.15,
+    "nota_anomalia_ajustada": 76.92,
+    "ranking_final": 80.56,
     "categoria_score": "MUITO BOA"
   }
 ]
