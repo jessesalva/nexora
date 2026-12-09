@@ -40,7 +40,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 45,
+    "dias_ate_viagem": 44,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -94,7 +94,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 41,
+    "dias_ate_viagem": 40,
     "potencial_comercial": 75,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -148,7 +148,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 45,
+    "dias_ate_viagem": 44,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -202,7 +202,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 55,
+    "dias_ate_viagem": 54,
     "potencial_comercial": 85,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -256,7 +256,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 66,
+    "dias_ate_viagem": 65,
     "potencial_comercial": 86,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -310,7 +310,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 69,
+    "dias_ate_viagem": 68,
     "potencial_comercial": 84,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -364,7 +364,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 73,
+    "dias_ate_viagem": 72,
     "potencial_comercial": 78,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -418,7 +418,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 49,
+    "dias_ate_viagem": 48,
     "potencial_comercial": 80,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -472,7 +472,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 38,
+    "dias_ate_viagem": 37,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -525,7 +525,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 41,
+    "dias_ate_viagem": 40,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -578,7 +578,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 45,
+    "dias_ate_viagem": 44,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -632,7 +632,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 45,
+    "dias_ate_viagem": 44,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -686,7 +686,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 55,
+    "dias_ate_viagem": 54,
     "potencial_comercial": 70,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -740,7 +740,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 29,
+    "dias_ate_viagem": 28,
     "potencial_comercial": 70,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -792,7 +792,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 42,
+    "dias_ate_viagem": 41,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -846,7 +846,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 59,
+    "dias_ate_viagem": 58,
     "potencial_comercial": 71,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -899,7 +899,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 38,
+    "dias_ate_viagem": 37,
     "potencial_comercial": 70,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -952,7 +952,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 27,
+    "dias_ate_viagem": 26,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -963,6 +963,59 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 80.21,
+    "categoria_score": "MUITO BOA"
+  },
+  {
+    "nome": "Pisa - Sicilia Occidentale - Hotel Villa d'Amato",
+    "produto": "Hotel Villa d'Amato",
+    "origem": "Pisa",
+    "destino": "Sicilia Occidentale",
+    "preco": 87.01,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-02-22",
+    "volta": "2027-02-24",
+    "imagem": "https://hotels.staticroot.com/gh/HM-patio_jfme6m.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47067124456&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 2,
+    "preco_por_dia": 43.51,
+    "mediana_preco_produto": 225.24,
+    "anomalia_preco_percentual": 61.37,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 3,
+    "desconto_percentual": 0,
+    "nexora_score": 85.16,
+    "score_detalhes": {
+      "preco_global": 19.91,
+      "preco_por_dia": 19.4,
+      "destino": 14.86,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 7,
+      "duracao": 6
+    },
+    "mediana_preco_feed": 539.99,
+    "duracao_validada": 2,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 75,
+    "potencial_comercial": 71,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "bom_preco_dia",
+      "boa_antecedencia"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 80.14,
     "categoria_score": "MUITO BOA"
   },
   {
@@ -1006,7 +1059,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 73,
+    "dias_ate_viagem": 72,
     "potencial_comercial": 78,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -1017,60 +1070,6 @@
     "nota_anomalia": 88.33,
     "nota_anomalia_ajustada": 70.66,
     "ranking_final": 79.84,
-    "categoria_score": "MUITO BOA"
-  },
-  {
-    "nome": "Venezia - Maiorca - Villa Palmer",
-    "produto": "Villa Palmer",
-    "origem": "Venezia",
-    "destino": "Maiorca",
-    "preco": 196.5,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-02-12",
-    "volta": "2027-02-19",
-    "imagem": "https://hotels.staticroot.com/hotels/iabnu1k5zs9ubsvymclb.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47067128962&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 7,
-    "preco_por_dia": 28.07,
-    "mediana_preco_produto": 467.07,
-    "anomalia_preco_percentual": 57.93,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 4,
-    "desconto_percentual": 0,
-    "nexora_score": 83.54,
-    "score_detalhes": {
-      "preco_global": 17.97,
-      "preco_por_dia": 19.9,
-      "destino": 14.67,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 7,
-      "duracao": 6
-    },
-    "mediana_preco_feed": 539.99,
-    "duracao_validada": 7,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 66,
-    "potencial_comercial": 72,
-    "sinais_comerciais": [
-      "preco_atrativo",
-      "excelente_preco_dia",
-      "duracao_atrativa",
-      "boa_antecedencia"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 79.55,
     "categoria_score": "MUITO BOA"
   }
 ]
