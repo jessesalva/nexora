@@ -40,7 +40,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 75,
+    "dias_ate_viagem": 74,
     "potencial_comercial": 86,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -51,6 +51,60 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 85.56,
+    "categoria_score": "EXCELENTE"
+  },
+  {
+    "nome": "Cagliari - Venezia - Hotel Altieri",
+    "produto": "Hotel Altieri",
+    "origem": "Cagliari",
+    "destino": "Venezia",
+    "preco": 84.37,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-01-24",
+    "volta": "2027-01-27",
+    "imagem": "https://hotels.staticroot.com/hotels/kqtes5q8lqo72prkjfjh.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47086914637&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 3,
+    "preco_por_dia": 28.12,
+    "mediana_preco_produto": 164.1,
+    "anomalia_preco_percentual": 48.59,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 5,
+    "desconto_percentual": 0,
+    "nexora_score": 86.77,
+    "score_detalhes": {
+      "preco_global": 19.9,
+      "preco_por_dia": 19.86,
+      "destino": 14.01,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 556.39,
+    "duracao_validada": 3,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 83,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "excelente_preco_dia",
+      "duracao_atrativa",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 84.62,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -94,7 +148,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 32,
+    "dias_ate_viagem": 31,
     "potencial_comercial": 86,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -148,7 +202,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 54,
+    "dias_ate_viagem": 53,
     "potencial_comercial": 85,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -202,7 +256,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 32,
+    "dias_ate_viagem": 31,
     "potencial_comercial": 86,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -256,7 +310,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 33,
+    "dias_ate_viagem": 32,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -310,7 +364,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 31,
+    "dias_ate_viagem": 30,
     "potencial_comercial": 79,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -320,60 +374,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 83.42,
-    "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Cagliari - Venezia - Hotel Altieri",
-    "produto": "Hotel Altieri",
-    "origem": "Cagliari",
-    "destino": "Venezia",
-    "preco": 84.37,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-01-24",
-    "volta": "2027-01-27",
-    "imagem": "https://hotels.staticroot.com/hotels/kqtes5q8lqo72prkjfjh.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47086914637&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 3,
-    "preco_por_dia": 28.12,
-    "mediana_preco_produto": 164.1,
-    "anomalia_preco_percentual": 48.59,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 5,
-    "desconto_percentual": 0,
-    "nexora_score": 85.77,
-    "score_detalhes": {
-      "preco_global": 19.9,
-      "preco_por_dia": 19.86,
-      "destino": 14.01,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 7,
-      "duracao": 7
-    },
-    "mediana_preco_feed": 556.39,
-    "duracao_validada": 3,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 46,
-    "potencial_comercial": 80,
-    "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "excelente_preco_dia",
-      "duracao_atrativa",
-      "boa_antecedencia"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 83.17,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -417,7 +417,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 40,
+    "dias_ate_viagem": 39,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -471,7 +471,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 45,
+    "dias_ate_viagem": 44,
     "potencial_comercial": 79,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -525,7 +525,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 37,
+    "dias_ate_viagem": 36,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -579,7 +579,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 52,
+    "dias_ate_viagem": 51,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -633,7 +633,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 36,
+    "dias_ate_viagem": 35,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -687,7 +687,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -741,7 +741,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 37,
+    "dias_ate_viagem": 36,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -794,7 +794,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 29,
+    "dias_ate_viagem": 28,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -848,7 +848,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -902,7 +902,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 42,
+    "dias_ate_viagem": 41,
     "potencial_comercial": 75,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -956,7 +956,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 39,
+    "dias_ate_viagem": 38,
     "potencial_comercial": 72,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -967,6 +967,60 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 80.84,
+    "categoria_score": "MUITO BOA"
+  },
+  {
+    "nome": "Cagliari - Venezia - hu Venezia Camping in Town",
+    "produto": "hu Venezia Camping in Town",
+    "origem": "Cagliari",
+    "destino": "Venezia",
+    "preco": 90.49,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-01-24",
+    "volta": "2027-01-27",
+    "imagem": "https://hotels.staticroot.com/gh/bungalow-superior_16634579922_o_w1cjs2.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47086914704&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 3,
+    "preco_por_dia": 30.16,
+    "mediana_preco_produto": 133.28,
+    "anomalia_preco_percentual": 32.11,
+    "sinal_anomalia_preco": "preco_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 4,
+    "desconto_percentual": 0,
+    "nexora_score": 84.51,
+    "score_detalhes": {
+      "preco_global": 19.86,
+      "preco_por_dia": 19.8,
+      "destino": 13.51,
+      "rota": 8.33,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 556.39,
+    "duracao_validada": 3,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 81,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "bom_preco_dia",
+      "duracao_atrativa",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 80.27,
+    "nota_anomalia_ajustada": 64.22,
+    "ranking_final": 80.41,
     "categoria_score": "MUITO BOA"
   },
   {
@@ -1010,7 +1064,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 36,
+    "dias_ate_viagem": 35,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -1021,59 +1075,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 80.36,
-    "categoria_score": "MUITO BOA"
-  },
-  {
-    "nome": "Napoli - Trento - Best Western Hotel Adige",
-    "produto": "Best Western Hotel Adige",
-    "origem": "Napoli",
-    "destino": "Trento",
-    "preco": 146.02,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-01-15",
-    "volta": "2027-01-18",
-    "imagem": "https://hotels.staticroot.com/hotels/f9qpzoj0ouu0e4longgp.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47086915837&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 3,
-    "preco_por_dia": 48.67,
-    "mediana_preco_produto": 265.62,
-    "anomalia_preco_percentual": 45.03,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 4,
-    "desconto_percentual": 0,
-    "nexora_score": 86.04,
-    "score_detalhes": {
-      "preco_global": 19.05,
-      "preco_por_dia": 19.0,
-      "destino": 15.0,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 7
-    },
-    "mediana_preco_feed": 556.39,
-    "duracao_validada": 3,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 37,
-    "potencial_comercial": 70,
-    "sinais_comerciais": [
-      "preco_atrativo",
-      "duracao_atrativa",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 80.32,
     "categoria_score": "MUITO BOA"
   }
 ]
