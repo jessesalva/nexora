@@ -40,7 +40,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 35,
+    "dias_ate_viagem": 34,
     "potencial_comercial": 90,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -94,7 +94,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 60,
+    "dias_ate_viagem": 59,
     "potencial_comercial": 86,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -148,7 +148,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 43,
+    "dias_ate_viagem": 42,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -202,7 +202,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 21,
+    "dias_ate_viagem": 20,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -256,7 +256,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 28,
+    "dias_ate_viagem": 27,
     "potencial_comercial": 86,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -310,7 +310,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 32,
+    "dias_ate_viagem": 31,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -364,7 +364,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 31,
+    "dias_ate_viagem": 30,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -418,7 +418,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 59,
+    "dias_ate_viagem": 58,
     "potencial_comercial": 80,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -429,6 +429,60 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 83.65,
+    "categoria_score": "EXCELENTE"
+  },
+  {
+    "nome": "Pisa - Marrakech - Le Relais De Marrakech",
+    "produto": "Le Relais De Marrakech",
+    "origem": "Pisa",
+    "destino": "Marrakech",
+    "preco": 97.17,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-01-25",
+    "volta": "2027-01-28",
+    "imagem": "https://hotels.staticroot.com/gh/piscine_relais_xoc7x7.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47099602332&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 3,
+    "preco_por_dia": 32.39,
+    "mediana_preco_produto": 627.89,
+    "anomalia_preco_percentual": 84.52,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 3,
+    "desconto_percentual": 0,
+    "nexora_score": 85.35,
+    "score_detalhes": {
+      "preco_global": 19.79,
+      "preco_por_dia": 19.81,
+      "destino": 12.75,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 551.56,
+    "duracao_validada": 3,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 81,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "bom_preco_dia",
+      "duracao_atrativa",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 83.24,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -472,7 +526,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 45,
+    "dias_ate_viagem": 44,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -526,7 +580,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 36,
+    "dias_ate_viagem": 35,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -580,7 +634,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 32,
+    "dias_ate_viagem": 31,
     "potencial_comercial": 69,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -591,60 +645,6 @@
     "nota_anomalia_ajustada": 100.0,
     "ranking_final": 82.3,
     "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Pisa - Marrakech - Le Relais De Marrakech",
-    "produto": "Le Relais De Marrakech",
-    "origem": "Pisa",
-    "destino": "Marrakech",
-    "preco": 97.17,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-01-25",
-    "volta": "2027-01-28",
-    "imagem": "https://hotels.staticroot.com/gh/piscine_relais_xoc7x7.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47099602332&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 3,
-    "preco_por_dia": 32.39,
-    "mediana_preco_produto": 627.89,
-    "anomalia_preco_percentual": 84.52,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 3,
-    "desconto_percentual": 0,
-    "nexora_score": 84.35,
-    "score_detalhes": {
-      "preco_global": 19.79,
-      "preco_por_dia": 19.81,
-      "destino": 12.75,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 7,
-      "duracao": 7
-    },
-    "mediana_preco_feed": 551.56,
-    "duracao_validada": 3,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 46,
-    "potencial_comercial": 78,
-    "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "bom_preco_dia",
-      "duracao_atrativa",
-      "boa_antecedencia"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 81.79,
-    "categoria_score": "MUITO BOA"
   },
   {
     "nome": "Milano - Atene - Hotel Lux",
@@ -687,7 +687,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 36,
+    "dias_ate_viagem": 35,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -740,7 +740,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -793,7 +793,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 34,
+    "dias_ate_viagem": 33,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -803,6 +803,60 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 81.63,
+    "categoria_score": "MUITO BOA"
+  },
+  {
+    "nome": "Napoli - Area di Hurghada - Majestic apartments",
+    "produto": "Majestic apartments",
+    "origem": "Napoli",
+    "destino": "Area di Hurghada",
+    "preco": 147.51,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-02-24",
+    "volta": "2027-03-03",
+    "imagem": "https://hotels.staticroot.com/hotels/qubyqggmj6342c542wxa.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47099604539&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 7,
+    "preco_por_dia": 21.07,
+    "mediana_preco_produto": 340.22,
+    "anomalia_preco_percentual": 56.64,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 3,
+    "desconto_percentual": 0,
+    "nexora_score": 84.94,
+    "score_detalhes": {
+      "preco_global": 18.95,
+      "preco_por_dia": 19.99,
+      "destino": 15.0,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 7,
+      "duracao": 6
+    },
+    "mediana_preco_feed": 551.56,
+    "duracao_validada": 7,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 75,
+    "potencial_comercial": 76,
+    "sinais_comerciais": [
+      "preco_atrativo",
+      "excelente_preco_dia",
+      "duracao_atrativa",
+      "boa_antecedencia"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 81.52,
     "categoria_score": "MUITO BOA"
   },
   {
@@ -846,7 +900,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 64,
+    "dias_ate_viagem": 63,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -900,7 +954,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 43,
+    "dias_ate_viagem": 42,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -954,7 +1008,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 36,
+    "dias_ate_viagem": 35,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -1008,7 +1062,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 70,
+    "dias_ate_viagem": 69,
     "potencial_comercial": 71,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -1018,59 +1072,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 80.28,
-    "categoria_score": "MUITO BOA"
-  },
-  {
-    "nome": "Napoli - Area di Hurghada - Majestic apartments",
-    "produto": "Majestic apartments",
-    "origem": "Napoli",
-    "destino": "Area di Hurghada",
-    "preco": 147.51,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-02-24",
-    "volta": "2027-03-03",
-    "imagem": "https://hotels.staticroot.com/hotels/qubyqggmj6342c542wxa.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47099604539&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 7,
-    "preco_por_dia": 21.07,
-    "mediana_preco_produto": 340.22,
-    "anomalia_preco_percentual": 56.64,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 3,
-    "desconto_percentual": 0,
-    "nexora_score": 84.94,
-    "score_detalhes": {
-      "preco_global": 18.95,
-      "preco_por_dia": 19.99,
-      "destino": 15.0,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 7,
-      "duracao": 6
-    },
-    "mediana_preco_feed": 551.56,
-    "duracao_validada": 7,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 76,
-    "potencial_comercial": 71,
-    "sinais_comerciais": [
-      "preco_atrativo",
-      "excelente_preco_dia",
-      "duracao_atrativa"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 80.02,
     "categoria_score": "MUITO BOA"
   }
 ]
