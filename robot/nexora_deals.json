@@ -40,7 +40,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 33,
+    "dias_ate_viagem": 32,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -94,7 +94,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 27,
+    "dias_ate_viagem": 26,
     "potencial_comercial": 88,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -148,7 +148,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 48,
+    "dias_ate_viagem": 47,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -202,7 +202,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 34,
+    "dias_ate_viagem": 33,
     "potencial_comercial": 86,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -213,6 +213,59 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 84.84,
+    "categoria_score": "EXCELENTE"
+  },
+  {
+    "nome": "Roma - Marrakech - Le Relais De Marrakech",
+    "produto": "Le Relais De Marrakech",
+    "origem": "Roma",
+    "destino": "Marrakech",
+    "preco": 59.54,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-01-26",
+    "volta": "2027-01-28",
+    "imagem": "https://hotels.staticroot.com/gh/piscine_relais_xoc7x7.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47067124275&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 2,
+    "preco_por_dia": 29.77,
+    "mediana_preco_produto": 120.61,
+    "anomalia_preco_percentual": 50.63,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 4,
+    "desconto_percentual": 0,
+    "nexora_score": 86.83,
+    "score_detalhes": {
+      "preco_global": 19.99,
+      "preco_por_dia": 19.84,
+      "destino": 15.0,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 6
+    },
+    "mediana_preco_feed": 525.6,
+    "duracao_validada": 2,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 81,
+    "sinais_comerciais": [
+      "preco_excepcional",
+      "excelente_preco_dia",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 84.06,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -256,7 +309,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 31,
+    "dias_ate_viagem": 30,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -310,7 +363,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -363,7 +416,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 31,
+    "dias_ate_viagem": 30,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -417,7 +470,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 64,
+    "dias_ate_viagem": 63,
     "potencial_comercial": 80,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -470,7 +523,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 63,
+    "dias_ate_viagem": 62,
     "potencial_comercial": 78,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -524,7 +577,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 29,
+    "dias_ate_viagem": 28,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -535,59 +588,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 82.78,
-    "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Roma - Marrakech - Le Relais De Marrakech",
-    "produto": "Le Relais De Marrakech",
-    "origem": "Roma",
-    "destino": "Marrakech",
-    "preco": 59.54,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-01-26",
-    "volta": "2027-01-28",
-    "imagem": "https://hotels.staticroot.com/gh/piscine_relais_xoc7x7.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47067124275&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 2,
-    "preco_por_dia": 29.77,
-    "mediana_preco_produto": 120.61,
-    "anomalia_preco_percentual": 50.63,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 4,
-    "desconto_percentual": 0,
-    "nexora_score": 85.83,
-    "score_detalhes": {
-      "preco_global": 19.99,
-      "preco_por_dia": 19.84,
-      "destino": 15.0,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 7,
-      "duracao": 6
-    },
-    "mediana_preco_feed": 525.6,
-    "duracao_validada": 2,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 46,
-    "potencial_comercial": 78,
-    "sinais_comerciais": [
-      "preco_excepcional",
-      "excelente_preco_dia",
-      "boa_antecedencia"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 82.61,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -631,7 +631,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 42,
+    "dias_ate_viagem": 41,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -685,7 +685,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 38,
+    "dias_ate_viagem": 37,
     "potencial_comercial": 82,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -739,7 +739,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 35,
+    "dias_ate_viagem": 34,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -792,7 +792,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 29,
+    "dias_ate_viagem": 28,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -845,7 +845,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 42,
+    "dias_ate_viagem": 41,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -898,7 +898,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 70,
+    "dias_ate_viagem": 69,
     "potencial_comercial": 80,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -952,7 +952,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 35,
+    "dias_ate_viagem": 34,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -1006,7 +1006,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 31,
+    "dias_ate_viagem": 30,
     "potencial_comercial": 75,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -1060,7 +1060,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 63,
+    "dias_ate_viagem": 62,
     "potencial_comercial": 73,
     "sinais_comerciais": [
       "preco_muito_atrativo",
