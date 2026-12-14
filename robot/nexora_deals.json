@@ -40,7 +40,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 32,
+    "dias_ate_viagem": 31,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -94,7 +94,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 34,
+    "dias_ate_viagem": 33,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -148,7 +148,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 57,
+    "dias_ate_viagem": 56,
     "potencial_comercial": 86,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -202,7 +202,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 50,
+    "dias_ate_viagem": 49,
     "potencial_comercial": 84,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -213,6 +213,60 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 84.57,
+    "categoria_score": "EXCELENTE"
+  },
+  {
+    "nome": "Milano - Malta - Solana Hotel & Spa",
+    "produto": "Solana Hotel & Spa",
+    "origem": "Milano",
+    "destino": "Malta",
+    "preco": 92.07,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-01-28",
+    "volta": "2027-02-01",
+    "imagem": "https://hotels.staticroot.com/hotels/latcvmrpy0lzdyn1ko9m.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47067124790&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 4,
+    "preco_por_dia": 23.02,
+    "mediana_preco_produto": 151.37,
+    "anomalia_preco_percentual": 39.18,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 7,
+    "desconto_percentual": 0,
+    "nexora_score": 84.96,
+    "score_detalhes": {
+      "preco_global": 19.83,
+      "preco_por_dia": 19.97,
+      "destino": 13.25,
+      "rota": 8.91,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 537.66,
+    "duracao_validada": 4,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 86,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "excelente_preco_dia",
+      "duracao_ideal",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 97.95,
+    "nota_anomalia_ajustada": 78.36,
+    "ranking_final": 84.28,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -256,7 +310,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 19,
+    "dias_ate_viagem": 18,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -309,7 +363,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 38,
+    "dias_ate_viagem": 37,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -362,7 +416,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 32,
+    "dias_ate_viagem": 31,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -373,60 +427,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 84.07,
-    "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Venezia - Malta - Bella Vista Hotel",
-    "produto": "Bella Vista Hotel",
-    "origem": "Venezia",
-    "destino": "Malta",
-    "preco": 91.64,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-01-14",
-    "volta": "2027-01-18",
-    "imagem": "https://hotels.staticroot.com/gh/92521402_pzvhab.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47099602347&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 4,
-    "preco_por_dia": 22.91,
-    "mediana_preco_produto": 172.48,
-    "anomalia_preco_percentual": 46.87,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 9,
-    "desconto_percentual": 0,
-    "nexora_score": 83.86,
-    "score_detalhes": {
-      "preco_global": 19.84,
-      "preco_por_dia": 19.97,
-      "destino": 13.36,
-      "rota": 7.69,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 7
-    },
-    "mediana_preco_feed": 537.66,
-    "duracao_validada": 4,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 32,
-    "potencial_comercial": 86,
-    "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "excelente_preco_dia",
-      "duracao_ideal",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 83.92,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -470,7 +470,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 38,
+    "dias_ate_viagem": 37,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -523,7 +523,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 45,
+    "dias_ate_viagem": 44,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -577,7 +577,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 44,
+    "dias_ate_viagem": 43,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -631,7 +631,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 43,
+    "dias_ate_viagem": 42,
     "potencial_comercial": 78,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -685,7 +685,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 40,
+    "dias_ate_viagem": 39,
     "potencial_comercial": 79,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -739,7 +739,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 31,
+    "dias_ate_viagem": 30,
     "potencial_comercial": 87,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -793,7 +793,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 42,
+    "dias_ate_viagem": 41,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -847,7 +847,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 31,
+    "dias_ate_viagem": 30,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -900,7 +900,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 37,
+    "dias_ate_viagem": 36,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -953,7 +953,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 75,
+    "dias_ate_viagem": 74,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -1006,7 +1006,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 29,
+    "dias_ate_viagem": 28,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -1059,7 +1059,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 36,
+    "dias_ate_viagem": 35,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
