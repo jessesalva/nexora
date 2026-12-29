@@ -1,5 +1,59 @@
 [
   {
+    "nome": "Bari - Malta - Cardor Holiday Complex",
+    "produto": "Cardor Holiday Complex",
+    "origem": "Bari",
+    "destino": "Malta",
+    "preco": 66.82,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-02-12",
+    "volta": "2027-02-15",
+    "imagem": "https://hotels.staticroot.com/hotels/q6ir1jweqewfqtgovcx4.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47086914512&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 3,
+    "preco_por_dia": 22.27,
+    "mediana_preco_produto": 247.63,
+    "anomalia_preco_percentual": 73.02,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 4,
+    "desconto_percentual": 0,
+    "nexora_score": 87.71,
+    "score_detalhes": {
+      "preco_global": 19.98,
+      "preco_por_dia": 19.99,
+      "destino": 14.75,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 454.03,
+    "duracao_validada": 3,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 87,
+    "sinais_comerciais": [
+      "preco_excepcional",
+      "excelente_preco_dia",
+      "duracao_atrativa",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 86.34,
+    "categoria_score": "EXCELENTE"
+  },
+  {
     "nome": "Roma - Praga - Gallery Hotel SIS",
     "produto": "Gallery Hotel SIS",
     "origem": "Roma",
@@ -40,7 +94,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 19,
+    "dias_ate_viagem": 18,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -51,6 +105,60 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 85.19,
+    "categoria_score": "EXCELENTE"
+  },
+  {
+    "nome": "Brindisi - Roma - Seven Hills Camping Village",
+    "produto": "Seven Hills Camping Village",
+    "origem": "Brindisi",
+    "destino": "Roma",
+    "preco": 83.34,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-02-12",
+    "volta": "2027-02-15",
+    "imagem": "https://hotels.staticroot.com/hotels/c53xzo9otnpaqi95diir.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47297844249&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 3,
+    "preco_por_dia": 27.78,
+    "mediana_preco_produto": 186.22,
+    "anomalia_preco_percentual": 55.25,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 11,
+    "desconto_percentual": 0,
+    "nexora_score": 87.67,
+    "score_detalhes": {
+      "preco_global": 19.92,
+      "preco_por_dia": 19.95,
+      "destino": 14.81,
+      "rota": 10.0,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 454.03,
+    "duracao_validada": 3,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 83,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "excelente_preco_dia",
+      "duracao_atrativa",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 85.12,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -94,7 +202,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 21,
+    "dias_ate_viagem": 20,
     "potencial_comercial": 90,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -148,7 +256,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 26,
+    "dias_ate_viagem": 25,
     "potencial_comercial": 75,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -159,114 +267,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 100.0,
     "ranking_final": 85.1,
-    "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Palermo - Roma - Seven Hills Camping Village",
-    "produto": "Seven Hills Camping Village",
-    "origem": "Palermo",
-    "destino": "Roma",
-    "preco": 83.69,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-02-04",
-    "volta": "2027-02-07",
-    "imagem": "https://hotels.staticroot.com/hotels/c53xzo9otnpaqi95diir.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47310992406&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 3,
-    "preco_por_dia": 27.9,
-    "mediana_preco_produto": 186.22,
-    "anomalia_preco_percentual": 55.06,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 11,
-    "desconto_percentual": 0,
-    "nexora_score": 87.6,
-    "score_detalhes": {
-      "preco_global": 19.91,
-      "preco_por_dia": 19.94,
-      "destino": 14.74,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 7
-    },
-    "mediana_preco_feed": 454.03,
-    "duracao_validada": 3,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 38,
-    "potencial_comercial": 83,
-    "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "excelente_preco_dia",
-      "duracao_atrativa",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 85.08,
-    "categoria_score": "EXCELENTE"
-  },
-  {
-    "nome": "Bari - Malta - Cardor Holiday Complex",
-    "produto": "Cardor Holiday Complex",
-    "origem": "Bari",
-    "destino": "Malta",
-    "preco": 66.82,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-02-12",
-    "volta": "2027-02-15",
-    "imagem": "https://hotels.staticroot.com/hotels/q6ir1jweqewfqtgovcx4.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47086914512&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 3,
-    "preco_por_dia": 22.27,
-    "mediana_preco_produto": 247.63,
-    "anomalia_preco_percentual": 73.02,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 4,
-    "desconto_percentual": 0,
-    "nexora_score": 86.71,
-    "score_detalhes": {
-      "preco_global": 19.98,
-      "preco_por_dia": 19.99,
-      "destino": 14.75,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 7,
-      "duracao": 7
-    },
-    "mediana_preco_feed": 454.03,
-    "duracao_validada": 3,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 46,
-    "potencial_comercial": 84,
-    "sinais_comerciais": [
-      "preco_excepcional",
-      "excelente_preco_dia",
-      "duracao_atrativa",
-      "boa_antecedencia"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 84.89,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -310,7 +310,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 35,
+    "dias_ate_viagem": 34,
     "potencial_comercial": 83,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -321,6 +321,60 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 84.66,
+    "categoria_score": "EXCELENTE"
+  },
+  {
+    "nome": "Bari - Malta - Relax Inn Hotel",
+    "produto": "Relax Inn Hotel",
+    "origem": "Bari",
+    "destino": "Malta",
+    "preco": 79.35,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-02-12",
+    "volta": "2027-02-15",
+    "imagem": "https://hotels.staticroot.com/hotels/nm3snyc1vuz9qbhxr8rx.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47310992343&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 3,
+    "preco_por_dia": 26.45,
+    "mediana_preco_produto": 280.3,
+    "anomalia_preco_percentual": 71.69,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 5,
+    "desconto_percentual": 0,
+    "nexora_score": 86.48,
+    "score_detalhes": {
+      "preco_global": 19.94,
+      "preco_por_dia": 19.96,
+      "destino": 14.2,
+      "rota": 9.39,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 454.03,
+    "duracao_validada": 3,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 83,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "excelente_preco_dia",
+      "duracao_atrativa",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 84.46,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -364,7 +418,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 41,
+    "dias_ate_viagem": 40,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -378,57 +432,56 @@
     "categoria_score": "EXCELENTE"
   },
   {
-    "nome": "Bari - Malta - Relax Inn Hotel",
-    "produto": "Relax Inn Hotel",
-    "origem": "Bari",
-    "destino": "Malta",
-    "preco": 79.35,
+    "nome": "Reggio Calabria - Venezia - Club Hotel",
+    "produto": "Club Hotel",
+    "origem": "Reggio Calabria",
+    "destino": "Venezia",
+    "preco": 63.76,
     "preco_original": null,
     "moeda": "EUR",
     "ida": "2027-02-12",
-    "volta": "2027-02-15",
-    "imagem": "https://hotels.staticroot.com/hotels/nm3snyc1vuz9qbhxr8rx.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47310992343&a=3043221&m=12374",
+    "volta": "2027-02-14",
+    "imagem": "https://hotels.staticroot.com/hotels/dxrshvtpez3sssiimzqn.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47304042386&a=3043221&m=12374",
     "fornecedor": "lastminute.com",
-    "duracao_dias": 3,
-    "preco_por_dia": 26.45,
-    "mediana_preco_produto": 280.3,
-    "anomalia_preco_percentual": 71.69,
+    "duracao_dias": 2,
+    "preco_por_dia": 31.88,
+    "mediana_preco_produto": 122.96,
+    "anomalia_preco_percentual": 48.15,
     "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
     "confianca_anomalia": "MEDIA",
     "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 5,
+    "amostra_referencia": 13,
     "desconto_percentual": 0,
-    "nexora_score": 85.48,
+    "nexora_score": 86.41,
     "score_detalhes": {
-      "preco_global": 19.94,
-      "preco_por_dia": 19.96,
-      "destino": 14.2,
-      "rota": 9.39,
+      "preco_global": 19.98,
+      "preco_por_dia": 19.89,
+      "destino": 14.53,
+      "rota": 10.0,
       "desconto": 0.0,
       "dados": 8,
-      "data": 7,
-      "duracao": 7
+      "data": 8,
+      "duracao": 6
     },
     "mediana_preco_feed": 454.03,
-    "duracao_validada": 3,
+    "duracao_validada": 2,
     "validacao_comercial": {
       "aprovada": true,
       "nivel": "APROVADA",
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 46,
-    "potencial_comercial": 80,
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 79,
     "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "excelente_preco_dia",
-      "duracao_atrativa",
-      "boa_antecedencia"
+      "preco_excepcional",
+      "bom_preco_dia",
+      "janela_compra_forte"
     ],
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 83.01,
+    "ranking_final": 83.23,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -472,7 +525,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 45,
+    "dias_ate_viagem": 44,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -526,7 +579,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 15,
+    "dias_ate_viagem": 14,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -580,7 +633,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 45,
+    "dias_ate_viagem": 44,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -634,7 +687,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 19,
+    "dias_ate_viagem": 18,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -688,7 +741,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 19,
+    "dias_ate_viagem": 18,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -699,6 +752,60 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 82.59,
+    "categoria_score": "EXCELENTE"
+  },
+  {
+    "nome": "Milano - Costa Brava - Hotel Miramar",
+    "produto": "Hotel Miramar",
+    "origem": "Milano",
+    "destino": "Costa Brava",
+    "preco": 117.27,
+    "preco_original": null,
+    "moeda": "EUR",
+    "ida": "2027-02-12",
+    "volta": "2027-02-15",
+    "imagem": "https://hotels.staticroot.com/hotels/ouxnjx1xgcr3ecolqmgd.jpg",
+    "link": "https://www.awin1.com/pclick.php?p=47310993450&a=3043221&m=12374",
+    "fornecedor": "lastminute.com",
+    "duracao_dias": 3,
+    "preco_por_dia": 39.09,
+    "mediana_preco_produto": 1328.74,
+    "anomalia_preco_percentual": 91.17,
+    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
+    "confianca_anomalia": "MEDIA",
+    "tipo_referencia_preco": "produto_duracao",
+    "amostra_referencia": 3,
+    "desconto_percentual": 0,
+    "nexora_score": 86.87,
+    "score_detalhes": {
+      "preco_global": 19.53,
+      "preco_por_dia": 19.69,
+      "destino": 14.84,
+      "rota": 9.81,
+      "desconto": 0.0,
+      "dados": 8,
+      "data": 8,
+      "duracao": 7
+    },
+    "mediana_preco_feed": 454.03,
+    "duracao_validada": 3,
+    "validacao_comercial": {
+      "aprovada": true,
+      "nivel": "APROVADA",
+      "motivos": [],
+      "alertas": []
+    },
+    "dias_ate_viagem": 45,
+    "potencial_comercial": 76,
+    "sinais_comerciais": [
+      "preco_muito_atrativo",
+      "bom_preco_dia",
+      "duracao_atrativa",
+      "janela_compra_forte"
+    ],
+    "nota_anomalia": 100,
+    "nota_anomalia_ajustada": 80.0,
+    "ranking_final": 82.58,
     "categoria_score": "EXCELENTE"
   },
   {
@@ -742,7 +849,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 28,
+    "dias_ate_viagem": 27,
     "potencial_comercial": 81,
     "sinais_comerciais": [
       "preco_muito_atrativo",
@@ -796,7 +903,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 18,
+    "dias_ate_viagem": 17,
     "potencial_comercial": 79,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -849,7 +956,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 51,
+    "dias_ate_viagem": 50,
     "potencial_comercial": 78,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -903,7 +1010,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 53,
+    "dias_ate_viagem": 52,
     "potencial_comercial": 76,
     "sinais_comerciais": [
       "preco_excepcional",
@@ -956,7 +1063,7 @@
       "motivos": [],
       "alertas": []
     },
-    "dias_ate_viagem": 43,
+    "dias_ate_viagem": 42,
     "potencial_comercial": 74,
     "sinais_comerciais": [
       "preco_atrativo",
@@ -967,112 +1074,6 @@
     "nota_anomalia": 100,
     "nota_anomalia_ajustada": 80.0,
     "ranking_final": 81.89,
-    "categoria_score": "MUITO BOA"
-  },
-  {
-    "nome": "Napoli - Milano - Idea Hotel Milano San Siro",
-    "produto": "Idea Hotel Milano San Siro",
-    "origem": "Napoli",
-    "destino": "Milano",
-    "preco": 77.56,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-01-30",
-    "volta": "2027-02-01",
-    "imagem": "https://hotels.staticroot.com/hotels/lnwosq9fwm9kk3aolopr.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47099602282&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 2,
-    "preco_por_dia": 38.78,
-    "mediana_preco_produto": 147.57,
-    "anomalia_preco_percentual": 47.44,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 6,
-    "desconto_percentual": 0,
-    "nexora_score": 86.65,
-    "score_detalhes": {
-      "preco_global": 19.94,
-      "preco_por_dia": 19.7,
-      "destino": 15.0,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 6
-    },
-    "mediana_preco_feed": 454.03,
-    "duracao_validada": 2,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 33,
-    "potencial_comercial": 74,
-    "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "bom_preco_dia",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 81.86,
-    "categoria_score": "MUITO BOA"
-  },
-  {
-    "nome": "Milano - Marsiglia - Appart'City Classic Marseille Euromed",
-    "produto": "Appart'City Classic Marseille Euromed",
-    "origem": "Milano",
-    "destino": "Marsiglia",
-    "preco": 77.91,
-    "preco_original": null,
-    "moeda": "EUR",
-    "ida": "2027-02-05",
-    "volta": "2027-02-07",
-    "imagem": "https://hotels.staticroot.com/gh/14-MAMI-marseille-euromed-appartement-hotel_c1jynh.jpg",
-    "link": "https://www.awin1.com/pclick.php?p=47310992324&a=3043221&m=12374",
-    "fornecedor": "lastminute.com",
-    "duracao_dias": 2,
-    "preco_por_dia": 38.95,
-    "mediana_preco_produto": 217.29,
-    "anomalia_preco_percentual": 64.14,
-    "sinal_anomalia_preco": "preco_muito_fora_do_padrao",
-    "confianca_anomalia": "MEDIA",
-    "tipo_referencia_preco": "produto_duracao",
-    "amostra_referencia": 3,
-    "desconto_percentual": 0,
-    "nexora_score": 86.64,
-    "score_detalhes": {
-      "preco_global": 19.94,
-      "preco_por_dia": 19.7,
-      "destino": 15.0,
-      "rota": 10.0,
-      "desconto": 0.0,
-      "dados": 8,
-      "data": 8,
-      "duracao": 6
-    },
-    "mediana_preco_feed": 454.03,
-    "duracao_validada": 2,
-    "validacao_comercial": {
-      "aprovada": true,
-      "nivel": "APROVADA",
-      "motivos": [],
-      "alertas": []
-    },
-    "dias_ate_viagem": 39,
-    "potencial_comercial": 74,
-    "sinais_comerciais": [
-      "preco_muito_atrativo",
-      "bom_preco_dia",
-      "janela_compra_forte"
-    ],
-    "nota_anomalia": 100,
-    "nota_anomalia_ajustada": 80.0,
-    "ranking_final": 81.85,
     "categoria_score": "MUITO BOA"
   }
 ]
